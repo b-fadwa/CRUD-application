@@ -35,6 +35,9 @@ The application is ideal for:
 
 The demo is organized around two main functional areas designed to highlight the core principles of Qodly development.
 
+![Main page](Project/Sources/Shared/visuals/crudApp.png)
+
+
 ---
 
 ### 🔐 1. Authentication System  
